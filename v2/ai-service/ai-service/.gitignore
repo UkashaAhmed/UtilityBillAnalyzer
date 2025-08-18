@@ -1,0 +1,74 @@
+# --- Python bytecode / caches ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# --- Environment / secrets ---
+.env
+.env.*
+*.env
+*.env.local
+
+# --- Packaging / build / dist ---
+build/
+dist/
+downloads/
+.eggs/
+*.egg-info/
+*.egg
+MANIFEST
+pip-wheel-metadata/
+
+# --- Logs / cache / test artifacts ---
+*.log
+logs/
+.cache/
+.pytest_cache/
+.hypothesis/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+
+# --- Type checker / linter caches ---
+.mypy_cache/
+.pytype/
+.pyre/
+.pyright/
+.ruff_cache/
+
+# --- IDE / Editor ---
+.idea/
+.vscode/
+*.iml
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+.jupyter/
+
+# --- OS-specific junk ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# --- App runtime artifacts (don’t commit user data) ---
+uploads/
+tmp/
+temp/
+previews/
+ocr_cache/
+pdf_cache/
+
+# If you keep sample bills for testing, put them under `samples/` and commit:
+# (unignore samples folder explicitly if you like)
+# !samples/**
+# !README.md
